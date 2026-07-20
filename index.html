@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>M2M Management — Agensi Live Streaming Mico Terpercaya, Kerja dari Rumah</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="M2M Management, agensi live streaming Mico terpercaya. Kerja sampingan online dari rumah, modal HP atau WiFi, gaji dan bonus live streaming setiap hari. Terbuka untuk seluruh Indonesia.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+  :root{
+    --ink-950:#0A0A0B;
+    --ink-900:#141416;
+    --ink-800:#1C1C1F;
+    --panel:#17171A;
+    --gold:#C9A227;
+    --gold-light:#E7C873;
+    --silver:#B9BDC4;
+    --bone:#F6F5F2;
+    --mist:#9B978F;
+    --hairline:rgba(246,245,242,0.10);
+    --grad-gold:linear-gradient(135deg, var(--gold) 0%, var(--gold-light) 100%);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink-950);
+    color:var(--bone);
+    font-family:'Jost',sans-serif;
+    line-height:1.65;
+    overflow-x:hidden;
+  }
+  .wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.12;letter-spacing:0.005em}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .icon{display:inline-block;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:11.5px;letter-spacing:0.22em;text-transform:uppercase;
+    color:var(--gold-light);
+  }
+
+  /* diamond mark — signature element, echoes the brand's own "2" diamond */
+  .diamond{
+    width:9px;height:9px;flex:none;
+    background:var(--grad-gold);
+    transform:rotate(45deg);
+  }
+
+  /* header */
+  .site-header{
+    position:sticky;top:0;z-index:30;
+    background:rgba(10,10,11,0.86);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--hairline);
+  }
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+  .wordmark{display:flex;align-items:center;gap:12px;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:19px;letter-spacing:0.06em}
+  .wordmark .mark{
+    width:38px;height:38px;border-radius:50%;
+    background:#111;border:1px solid var(--hairline);
+    display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;
+  }
+  .wordmark .mark img{width:100%;height:100%;object-fit:cover}
+  .main-nav{display:none;gap:36px;font-size:13.5px;letter-spacing:0.03em;color:var(--mist)}
+  .main-nav a:hover{color:var(--gold-light)}
+  @media(min-width:900px){ .main-nav{display:flex} }
+  .btn{
+    display:inline-flex;align-items:center;gap:10px;
+    font-family:'Jost',sans-serif;font-weight:500;font-size:13.5px;letter-spacing:0.04em;
+    padding:13px 26px;white-space:nowrap;border-radius:2px;
+  }
+  .btn .icon{width:15px;height:15px}
+  .btn-primary{background:var(--grad-gold);color:var(--ink-950);font-weight:600}
+  .btn-ghost{border:1px solid var(--hairline);color:var(--bone)}
+  .nav-cta{display:none}
+  @media(min-width:640px){ .nav-cta{display:inline-flex} }
+
+  /* hero */
+  .hero{position:relative;padding:110px 0 90px;overflow:hidden;text-align:center}
+  .hero-glow{
+    position:absolute;top:-260px;left:50%;transform:translateX(-50%);
+    width:820px;height:560px;border-radius:50%;
+    background:radial-gradient(closest-side, rgba(201,162,39,0.16), transparent 72%);
+    pointer-events:none;
+  }
+  .hero-inner{position:relative;max-width:760px;margin:0 auto}
+  .hero h1{
+    font-size:clamp(38px,6.4vw,68px);font-style:italic;margin-top:22px;color:var(--bone);
+  }
+  .hero h1 em{color:var(--gold-light);font-style:italic}
+  .hero p{margin-top:24px;color:var(--mist);font-size:16.5px;max-width:52ch;margin-left:auto;margin-right:auto}
+  .hero-actions{display:flex;gap:14px;justify-content:center;margin-top:36px;flex-wrap:wrap}
+
+  .hero-frame{
+    position:relative;max-width:920px;margin:72px auto 0;
+    border:1px solid var(--hairline);border-radius:4px;padding:10px;
+  }
+  .hero-frame-inner{
+    position:relative;border-radius:2px;overflow:hidden;aspect-ratio:21/9;
+  }
+  .hero-frame-inner img{width:100%;height:100%;object-fit:cover}
+  .hero-frame-caption{
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 8px 4px;font-family:'JetBrains Mono',monospace;font-size:11px;
+    letter-spacing:0.06em;color:var(--mist);text-transform:uppercase;
+  }
+
+  .stat-row{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:1px;
+    background:var(--hairline);border:1px solid var(--hairline);
+    max-width:760px;margin:56px auto 0;
+  }
+  @media(min-width:700px){ .stat-row{grid-template-columns:repeat(4,1fr)} }
+  .stat{background:var(--ink-950);padding:26px 16px;text-align:center}
+  .stat .num{font-family:'Cormorant Garamond',serif;font-size:30px;font-weight:600;color:var(--gold-light)}
+  .stat .lbl{font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.08em;text-transform:uppercase;color:var(--mist);margin-top:8px}
+
+  /* sections */
+  .section{padding:108px 0;border-top:1px solid var(--hairline)}
+  .section-head{max-width:640px;margin:0 auto 60px;text-align:center}
+  .section-head h2{font-size:clamp(30px,4.6vw,46px);margin-top:18px;font-style:italic}
+  .section-head p{color:var(--mist);margin-top:18px;font-size:15.5px}
+
+  /* tentang split */
+  .split{display:grid;grid-template-columns:1fr;gap:56px;align-items:center}
+  @media(min-width:880px){ .split{grid-template-columns:0.85fr 1.15fr;gap:76px} }
+  .split-media{position:relative;border:1px solid var(--hairline);padding:10px}
+  .split-media img{width:100%;height:100%;object-fit:cover}
+  .split h2{font-size:clamp(28px,4.2vw,42px);margin:18px 0 22px;font-style:italic}
+  .split > div p{color:var(--mist);font-size:15.5px;max-width:52ch}
+
+  .feature-list{margin-top:30px;display:grid;gap:20px}
+  .feature-list li{display:flex;gap:16px;align-items:flex-start;list-style:none}
+  .feature-list .icon-wrap{
+    width:40px;height:40px;flex:none;border-radius:50%;
+    background:var(--ink-800);border:1px solid var(--hairline);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .feature-list .icon{width:18px;height:18px;color:var(--gold-light)}
+  .feature-list strong{display:block;font-size:15.5px;margin-bottom:3px;font-weight:500}
+  .feature-list span{color:var(--mist);font-size:14px}
+
+  /* platform card */
+  .platform-card{
+    display:flex;flex-direction:column;gap:26px;
+    background:var(--panel);border:1px solid var(--hairline);
+    padding:46px;
+  }
+  @media(min-width:760px){ .platform-card{flex-direction:row;align-items:center;padding:56px} }
+  .platform-icon{
+    width:76px;height:76px;border-radius:50%;flex:none;
+    background:var(--grad-gold);display:flex;align-items:center;justify-content:center;
+  }
+  .platform-icon .icon{width:32px;height:32px;color:var(--ink-950);stroke-width:1.3}
+  .platform-card h3{font-size:26px;margin-bottom:12px;font-style:italic}
+  .platform-card p{color:var(--mist);font-size:15px;max-width:58ch}
+  .platform-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .platform-tags span{
+    font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.05em;
+    border:1px solid var(--hairline);padding:7px 14px;color:var(--mist);
+  }
+
+  /* dokumentasi — galeri talent asli */
+  .doc-gallery{
+    display:grid;grid-template-columns:repeat(2,1fr);gap:16px;
+  }
+  @media(min-width:640px){ .doc-gallery{grid-template-columns:repeat(3,1fr)} }
+  @media(min-width:900px){ .doc-gallery{grid-template-columns:repeat(5,1fr)} }
+  .doc-item{
+    position:relative;overflow:hidden;border:1px solid var(--hairline);
+    aspect-ratio:4/5;background:var(--ink-900);
+  }
+  .doc-item img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+  .doc-item:hover img{transform:scale(1.04)}
+  .doc-note{margin-top:28px;color:var(--mist);font-size:13px;text-align:center}
+
+  /* benefit cards */
+  .benefit-grid{display:grid;grid-template-columns:1fr;gap:1px;background:var(--hairline);border:1px solid var(--hairline)}
+  @media(min-width:760px){ .benefit-grid{grid-template-columns:repeat(4,1fr)} }
+  .benefit{background:var(--ink-950);padding:36px 28px}
+  .benefit .icon-wrap{
+    width:44px;height:44px;border-radius:50%;
+    background:var(--ink-800);border:1px solid var(--hairline);
+    display:flex;align-items:center;justify-content:center;margin-bottom:20px;
+  }
+  .benefit .icon{width:20px;height:20px;color:var(--gold-light)}
+  .benefit h3{font-size:19px;margin-bottom:10px;font-style:italic}
+  .benefit p{color:var(--mist);font-size:13.5px}
+
+  /* process steps */
+  .steps{display:grid;grid-template-columns:1fr;gap:0}
+  @media(min-width:760px){ .steps{grid-template-columns:repeat(4,1fr);gap:28px} }
+  .step{position:relative;padding:30px 0;border-top:1px solid var(--hairline)}
+  @media(min-width:760px){ .step{border-top:none;padding:0} }
+  .step .idx{font-family:'Cormorant Garamond',serif;font-size:34px;font-style:italic;color:var(--gold-light)}
+  .step h3{font-size:18px;margin:14px 0 8px;font-weight:500;font-family:'Jost',sans-serif;font-style:normal}
+  .step p{color:var(--mist);font-size:14px}
+
+  /* cta panel */
+  .cta-panel{
+    position:relative;overflow:hidden;text-align:center;
+    background:var(--panel);
+    border:1px solid var(--hairline);
+    padding:70px 40px;
+  }
+  @media(min-width:760px){ .cta-panel{padding:88px 60px} }
+  .cta-panel h2{font-size:clamp(30px,4.8vw,46px);max-width:20ch;margin:20px auto 0;font-style:italic}
+  .cta-panel p{color:var(--mist);max-width:50ch;margin:20px auto 0}
+  .cta-actions{display:flex;gap:14px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+
+  /* footer */
+  .site-footer{padding:60px 0 44px;border-top:1px solid var(--hairline)}
+  .footer-top{display:flex;flex-direction:column;gap:30px}
+  @media(min-width:760px){ .footer-top{flex-direction:row;justify-content:space-between;align-items:flex-start} }
+  .footer-links{display:flex;gap:30px;flex-wrap:wrap;font-size:13.5px;color:var(--mist)}
+  .footer-links a:hover{color:var(--gold-light)}
+  .social-links{display:flex;gap:12px;margin-top:22px}
+  .social-links a{
+    width:38px;height:38px;border-radius:50%;border:1px solid var(--hairline);
+    display:flex;align-items:center;justify-content:center;
+  }
+  .social-links a:hover{border-color:var(--gold)}
+  .social-links .icon{width:16px;height:16px}
+  .footer-bottom{margin-top:48px;padding-top:26px;border-top:1px solid var(--hairline);display:flex;flex-direction:column;gap:8px}
+  @media(min-width:760px){ .footer-bottom{flex-direction:row;justify-content:space-between} }
+  .footer-bottom p{color:var(--mist);font-size:12px;font-family:'JetBrains Mono',monospace;letter-spacing:0.03em}
+
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto}
+    .doc-item img{transition:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ==== SVG ICON DEFS — tanpa emoji, seluruh ikon dibuat khusus ==== -->
+<svg style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true">
+  <defs>
+    <symbol id="i-broadcast" viewBox="0 0 24 24"><path class="icon" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path class="icon" d="M7.5 8.5a6.5 6.5 0 0 0 0 7M16.5 8.5a6.5 6.5 0 0 1 0 7"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect class="icon" x="9" y="3" width="6" height="11" rx="3"/><path class="icon" d="M5 11a7 7 0 0 0 14 0M12 18v3M9 21h6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path class="icon" d="M4 19V5M4 19h16"/><path class="icon" d="M8 16l4-5 3 3 5-7"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect class="icon" x="3" y="6" width="18" height="13" rx="1"/><path class="icon" d="M3 10h18"/><circle cx="16.5" cy="14" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path class="icon" d="M12 3l7 3v6c0 5-3.5 7.5-7 9-3.5-1.5-7-4-7-9V6l7-3z"/><path class="icon" d="M9 12l2 2 4-4"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path class="icon" d="M4 13a8 8 0 0 1 16 0"/><rect class="icon" x="3" y="13" width="4" height="6" rx="1.2"/><rect class="icon" x="17" y="13" width="4" height="6" rx="1.2"/><path class="icon" d="M19 19v1a3 3 0 0 1-3 3h-3"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect class="icon" x="3" y="5" width="18" height="16" rx="1"/><path class="icon" d="M3 10h18M8 3v4M16 3v4"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path class="icon" d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path class="icon" d="M7 17l-1.5 4L10 19.5A9 9 0 1 0 4 12a9 9 0 0 0 1.5 5z"/><path class="icon" d="M9 9.5c0 3.5 2.5 6 6 6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect class="icon" x="4" y="4" width="16" height="16" rx="4"/><circle class="icon" cx="12" cy="12" r="3.5"/><circle cx="16.5" cy="7.5" r="1" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path class="icon" d="M14 4v10.5a3.5 3.5 0 1 1-3.5-3.5"/><path class="icon" d="M14 4c0 2.5 2 4.5 4.5 4.5"/></symbol>
+  </defs>
+</svg>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="wordmark" href="#top">
+      <span class="mark"><img src="assets/logo.jpg" alt="Logo M2M Management"></span>
+      M2M MANAGEMENT
+    </a>
+    <nav class="main-nav">
+      <a href="#tentang">Tentang</a>
+      <a href="#platform">Platform</a>
+      <a href="#dokumentasi">Dokumentasi</a>
+      <a href="#proses">Bergabung</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a class="btn btn-primary nav-cta" href="https://wa.me/6281377272806" target="_blank" rel="noopener">
+      Gabung Jadi Talent
+    </a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-glow"></div>
+  <div class="wrap hero-inner">
+    <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Live Streaming Mico · Kerja dari Rumah</p>
+    <h1>Kerja dari rumah, <em>live dapat uang.</em></h1>
+    <p>M2M Management membuka kesempatan bergabung sebagai talent live streaming di Mico. Modal HP atau WiFi saja, kamu sudah bisa mulai bersiaran dan menghasilkan uang dari rumah — dengan jadwal terstruktur dan pendampingan profesional. Terbuka untuk seluruh Indonesia yang memiliki jaringan internet bagus.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="https://wa.me/6281377272806" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-whatsapp"/></svg>
+        Gabung Sekarang
+      </a>
+      <a class="btn btn-ghost" href="#dokumentasi">
+        Lihat Dokumentasi
+        <svg class="icon"><use href="#i-arrow"/></svg>
+      </a>
+    </div>
+
+    <!-- ==== GAMBAR HERO: ganti src dengan foto/momen dokumentasi asli Anda ==== -->
+    <div class="hero-frame">
+      <div class="hero-frame-inner">
+        <img src="https://images.unsplash.com/photo-1598550476439-6847785fcea6?auto=format&fit=crop&w=1600&q=80" alt="Momen siaran talent M2M Management">
+      </div>
+      <div class="hero-frame-caption">
+        <span>M2M Management — Live Session</span>
+        <span>Mico Live</span>
+      </div>
+    </div>
+
+    <div class="stat-row">
+      <div class="stat"><div class="num">16+</div><div class="lbl">Talent Aktif</div></div>
+      <div class="stat"><div class="num">1.2M+</div><div class="lbl">Total Followers</div></div>
+      <div class="stat"><div class="num">24/7</div><div class="lbl">Dukungan Manajemen</div></div>
+      <div class="stat"><div class="num">2021</div><div class="lbl">Berdiri Sejak</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tentang">
+  <div class="wrap">
+    <div class="split">
+      <div class="split-media">
+        <img src="https://images.unsplash.com/photo-1614680376573-df3480f0c6ff?auto=format&fit=crop&w=900&q=80" alt="Ruang siaran talent M2M Management">
+      </div>
+      <div>
+        <p class="eyebrow"><span class="diamond"></span>Tentang Kami</p>
+        <h2>Manajemen yang dijalankan dengan martabat.</h2>
+        <p>M2M Management membangun sistem manajemen live streaming yang terstruktur dan bermartabat — bukan sekadar mempertemukan talent dengan platform, tapi mendampingi setiap tahap kariernya dengan standar yang setara industri hiburan profesional.</p>
+        <ul class="feature-list">
+          <li>
+            <span class="icon-wrap"><svg class="icon"><use href="#i-calendar"/></svg></span>
+            <div><strong>Jadwal Siaran Terstruktur</strong><span>Rotasi jam tayang yang teratur untuk menjaga performa dan kesehatan talent.</span></div>
+          </li>
+          <li>
+            <span class="icon-wrap"><svg class="icon"><use href="#i-mic"/></svg></span>
+            <div><strong>Pembinaan Personal</strong><span>Coaching rutin soal gaya siaran, interaksi penonton, dan pengembangan karakter.</span></div>
+          </li>
+          <li>
+            <span class="icon-wrap"><svg class="icon"><use href="#i-wallet"/></svg></span>
+            <div><strong>Penghasilan Transparan</strong><span>Laporan pendapatan jelas, dibayarkan tepat waktu setiap periode.</span></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="platform">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Platform Mitra</p>
+      <h2>Bersiaran resmi di Mico Live.</h2>
+      <p>Seluruh talent M2M Management bersiaran melalui Mico Live. Terbuka untuk siapa saja di seluruh Indonesia yang memiliki jaringan internet bagus — cukup modal HP atau WiFi untuk mulai live streaming dan mendapatkan penghasilan.</p>
+    </div>
+    <div class="platform-card">
+      <div class="platform-icon"><svg class="icon"><use href="#i-broadcast"/></svg></div>
+      <div>
+        <h3>Mico Live</h3>
+        <p>Kami mendampingi proses onboarding talent ke Mico Live, mulai dari verifikasi akun, pengaturan jadwal siaran, hingga strategi meningkatkan jumlah penonton dan interaksi secara berkelanjutan.</p>
+        <div class="platform-tags">
+          <span>Verifikasi Akun</span>
+          <span>Optimasi Jadwal</span>
+          <span>Strategi Konten</span>
+          <span>Laporan Performa</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="dokumentasi">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Dokumentasi</p>
+      <h2>Wajah-wajah di balik panggung kami.</h2>
+      <p>Sebagian talent yang telah bergabung dan aktif bersiaran bersama M2M Management di Mico Live.</p>
+    </div>
+
+    <!-- ==== GALERI DOKUMENTASI: foto talent asli M2M Management, tambahkan lebih banyak sesuai kebutuhan ==== -->
+    <div class="doc-gallery">
+      <div class="doc-item">
+        <img src="assets/talent/nia-rania.jpg" alt="Talent M2M Management — Nia Rania">
+      </div>
+      <div class="doc-item">
+        <img src="assets/talent/naydin.jpg" alt="Talent M2M Management — Naydin">
+      </div>
+      <div class="doc-item">
+        <img src="assets/talent/justyou.jpg" alt="Talent M2M Management — Justyou">
+      </div>
+      <div class="doc-item">
+        <img src="assets/talent/dayu-ade.jpg" alt="Talent M2M Management — Dayu Ade">
+      </div>
+      <div class="doc-item">
+        <img src="assets/talent/justme.jpg" alt="Talent M2M Management — Justme">
+      </div>
+    </div>
+    <p class="doc-note">Tambahkan lebih banyak talent card di sini seiring bertambahnya anggota tim.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Kenapa Bergabung</p>
+      <h2>Kerja dari rumah, modal HP atau WiFi saja.</h2>
+    </div>
+    <div class="benefit-grid">
+      <div class="benefit">
+        <span class="icon-wrap"><svg class="icon"><use href="#i-broadcast"/></svg></span>
+        <h3>Modal HP atau WiFi</h3>
+        <p>Tidak perlu peralatan mahal — cukup handphone dan koneksi internet yang stabil untuk mulai live streaming dari rumah.</p>
+      </div>
+      <div class="benefit">
+        <span class="icon-wrap"><svg class="icon"><use href="#i-wallet"/></svg></span>
+        <h3>Penghasilan Tepat Waktu</h3>
+        <p>Sistem pembayaran yang jelas dan konsisten setiap periode.</p>
+      </div>
+      <div class="benefit">
+        <span class="icon-wrap"><svg class="icon"><use href="#i-headset"/></svg></span>
+        <h3>Dukungan 24/7</h3>
+        <p>Tim manajemen siap membantu kendala teknis maupun non-teknis kapan saja.</p>
+      </div>
+      <div class="benefit">
+        <span class="icon-wrap"><svg class="icon"><use href="#i-shield"/></svg></span>
+        <h3>Kontrak Transparan</h3>
+        <p>Perjanjian kerja sama yang jelas, tanpa biaya tersembunyi.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="proses">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Cara Daftar Jadi Talent</p>
+      <h2>Empat langkah menuju panggungmu.</h2>
+      <p>Cocok untuk kamu yang mencari kerja sampingan online atau penghasilan tambahan dari rumah.</p>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="idx">01</div>
+        <h3>Daftar &amp; Audisi</h3>
+        <p>Kirim data diri dan ikuti sesi audisi singkat bersama tim kami.</p>
+      </div>
+      <div class="step">
+        <div class="idx">02</div>
+        <h3>Onboarding &amp; Pelatihan</h3>
+        <p>Pengenalan sistem kerja, Mico Live, dan pelatihan dasar siaran.</p>
+      </div>
+      <div class="step">
+        <div class="idx">03</div>
+        <h3>Mulai Siaran Terjadwal</h3>
+        <p>Bersiaran sesuai jadwal yang disusun bersama tim manajemen.</p>
+      </div>
+      <div class="step">
+        <div class="idx">04</div>
+        <h3>Kembangkan Karier</h3>
+        <p>Evaluasi rutin dan strategi lanjutan untuk pertumbuhan followers dan penghasilan.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="kontak">
+  <div class="wrap">
+    <div class="cta-panel">
+      <p class="eyebrow" style="justify-content:center"><span class="diamond"></span>Pendaftaran Talent Dibuka</p>
+      <h2>Siap jadi bagian dari M2M Management?</h2>
+      <p>Kirim pesan ke tim kami untuk mulai proses pendaftaran dan audisi talent. Agensi live streaming terpercaya, resmi mitra Mico.</p>
+      <div class="cta-actions">
+        <a class="btn btn-primary" href="https://wa.me/6281377272806" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-whatsapp"/></svg>
+          Chat via WhatsApp — 0813-7727-2806
+        </a>
+        <a class="btn btn-ghost" href="https://instagram.com/m2mmanagement" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-instagram"/></svg>
+          Instagram Kami
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="wordmark" href="#top">
+          <span class="mark"><img src="assets/logo.jpg" alt="Logo M2M Management"></span>
+          M2M MANAGEMENT
+        </a>
+        <div class="social-links">
+          <a href="https://instagram.com/m2mmanagement" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="#i-instagram"/></svg></a>
+          <a href="https://tiktok.com/@m2mmanagement" target="_blank" rel="noopener" aria-label="TikTok"><svg class="icon"><use href="#i-tiktok"/></svg></a>
+          <a href="https://wa.me/6281377272806" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="icon"><use href="#i-whatsapp"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#tentang">Tentang</a>
+        <a href="#platform">Platform</a>
+        <a href="#dokumentasi">Dokumentasi</a>
+        <a href="#proses">Bergabung</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 M2M Management. Seluruh hak cipta dilindungi.</p>
+      <p>Admin: 0813-7727-2806 · Mitra resmi talent di Mico Live.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
